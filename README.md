@@ -1,4 +1,8 @@
-# Omar_Magdy-Portfolio 
+<div align="center">
+  
+# Omar Magdy-Portfolio 
+
+</div>
 
 #### Welcome to my Cybersecurity Portfolio.
 ## 🎯 About This Portfolio
